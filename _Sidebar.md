@@ -8,6 +8,6 @@
 * [Car](https://github.com/Jhin-Husshuck/vr-sickness-tester/wiki/Car)
 * [RollerCoaster](https://github.com/Jhin-Husshuck/vr-sickness-tester/wiki/RollerCoaster)
 * [Space](https://github.com/Jhin-Husshuck/vr-sickness-tester/wiki/Space)
---------------------------------------------------------
+
 ## Others
 * [DataBase](https://github.com/Jhin-Husshuck/vr-sickness-tester/wiki)
