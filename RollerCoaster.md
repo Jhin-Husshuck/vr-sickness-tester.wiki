@@ -10,13 +10,13 @@ _롤러 코스터를 타는 Scene_
 * 롤러코스터 카트와 트랙 외에 별다른 오브젝트 없음
 ----------------
 ## Alpha (Previous)
-![Horse](/assets/Rollercoaster_Alpha.png)
+![RollerCoaster](https://github.com/Jhin-Husshuck/vr-sickness-tester/blob/master/assets/Rollercoaster_Alpha.png)
 
 ### _Deprecated!_
 * 트랙 오브젝트가 최적화 되지 않아 성능이 크게 저하됨 (매우 낮은 프레임레이트)
 ---------------------------
 ## Beta (Now)
-![Horse](/assets/Rollercoaster_Beta.png)
+![RollerCoaster](https://github.com/Jhin-Husshuck/vr-sickness-tester/blob/master/assets/Rollercoaster_Beta.png)
 ### _Difference?_
 * 오브젝트의 Mesh를 결합하여 성능이 크게 향상됨(프레임레이트 상승)
 * 추가적인 Lighting 효과를 적용 (그래픽 품질 상승)
