@@ -10,13 +10,13 @@ _자동차를 타고 미래 도시를 주행하는 Scene_
 * 플레이어가 탑승하고 있는 자동차 오브젝트
 ----------------
 ## Alpha (Previous)
-![Drift](/assets/Car_Alpha.png)
+![Car](https://github.com/Jhin-Husshuck/vr-sickness-tester/blob/master/assets/Car_Alpha.png)
 
 ### _Deprecated!_
 * 텍스처 품질이 너무 낮아 입체감이 들지 않을 정도 (몰입감 저해)
 ---------------------------
 ## Beta (Now)
-![Drift](/assets/Car_Beta.png)
+![Car](https://github.com/Jhin-Husshuck/vr-sickness-tester/blob/master/assets/Car_Beta.png)
 ### _Difference?_
 * 전반적으로 디자인 컨셉을 변경함
 * 추가적인 Lighting 효과를 적용 (그래픽 품질 상승)
