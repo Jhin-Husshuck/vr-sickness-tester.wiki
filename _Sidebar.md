@@ -1,12 +1,11 @@
 **[Home](https://github.com/Jhin-Husshuck/vr-sickness-tester/wiki)**
 
-* [Horse](Horse)
-* [HellPark -> Centrifuge](Centrifuge)
-* [Boat](Boat)
-* [Drift](Drift)
-* [AirFighter](AirFighter)
-* [BounceBall](BounceBall)
-* [Car](Car)
-* [RollerCoaster](RollerCoaster)
-* [Space](Space)
-
+* [Horse](https://github.com/Jhin-Husshuck/vr-sickness-tester/wiki/Horse)
+* [HellPark -> Centrifuge](https://github.com/Jhin-Husshuck/vr-sickness-tester/wiki/Centrifuge)
+* [Boat](https://github.com/Jhin-Husshuck/vr-sickness-tester/wiki/Boat)
+* [Drift](https://github.com/Jhin-Husshuck/vr-sickness-tester/wiki/Drift)
+* [AirFighter](https://github.com/Jhin-Husshuck/vr-sickness-tester/wiki/AirFighter)
+* [BounceBall](https://github.com/Jhin-Husshuck/vr-sickness-tester/wiki/BounceBall)
+* [Car](https://github.com/Jhin-Husshuck/vr-sickness-tester/wiki/Car)
+* [RollerCoaster](https://github.com/Jhin-Husshuck/vr-sickness-tester/wiki/RollerCoaster)
+* [Space](https://github.com/Jhin-Husshuck/vr-sickness-tester/wiki/Space)
