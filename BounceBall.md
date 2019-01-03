@@ -10,14 +10,14 @@ _철제 구체 안에 갇혀서 통통 튀며 움직이는 Scene_
 * 플레이어가 탑승하고 있는 탄성 구체 오브젝트
 ----------------
 ## Alpha (Previously called 'MotorBike')
-![Drift](/assets/MotorBike_Alpha.png)
+![BounceBall](https://github.com/Jhin-Husshuck/vr-sickness-tester/blob/master/assets/MotorBike_Alpha.png)
 
 ### _Deprecated!_
 * 텍스처/그래픽 품질이 낮고 오토바이의 움직임이 부자연스러움
 * 구체 텍스처가 너무 촘촘하게 배치되어서 플레이어가 주변 환경을 인지하기 어려움
 ---------------------------
 ## Beta (Now)
-![Drift](/assets/BounceBall_Beta.png)
+![BounceBall](https://github.com/Jhin-Husshuck/vr-sickness-tester/blob/master/assets/BounceBall_Beta.png)
 
 ### _Difference?_
 * 전반적으로 디자인 컨셉을 변경함
