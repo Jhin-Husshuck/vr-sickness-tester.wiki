@@ -1,4 +1,3 @@
-# AirFighter (HoverBike)
 _전투기를 타고 비행하는 Scene_
 
 --------------------------
