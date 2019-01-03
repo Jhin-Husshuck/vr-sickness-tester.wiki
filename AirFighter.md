@@ -10,13 +10,13 @@ _전투기를 타고 비행하는 Scene_
 * 플레이어가 탑승하고 있는 전투기 오브젝트
 ----------------
 ## Alpha (Previously called 'HoverBike')
-![Drift](/assets/StarFighter_Alpha.png)
+![AirFighter](https://github.com/Jhin-Husshuck/vr-sickness-tester/blob/master/assets/StarFighter_Alpha.png)
 
 ### _Deprecated!_
 * 텍스처/그래픽 품질이 낮고 HoverBike의 움직임이 부자연스러움
 ---------------------------
 ## Beta (Now)
-![Drift](/assets/StarFighter_Beta.png)
+![AirFighter](https://github.com/Jhin-Husshuck/vr-sickness-tester/blob/master/assets/StarFighter_Beta.png)
 ### _Difference?_
 * 전반적으로 디자인 컨셉을 변경함
 * Lighting 효과를 적용 (그래픽 품질 상승)
