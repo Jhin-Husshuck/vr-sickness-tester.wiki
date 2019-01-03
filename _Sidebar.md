@@ -1,4 +1,4 @@
-[DataBase](https://github.com/Jhin-Husshuck/vr-sickness-tester/wiki)
+## Reference Scenes
 * [Horse](https://github.com/Jhin-Husshuck/vr-sickness-tester/wiki/Horse)
 * [HellPark -> Centrifuge](https://github.com/Jhin-Husshuck/vr-sickness-tester/wiki/Centrifuge)
 * [Boat](https://github.com/Jhin-Husshuck/vr-sickness-tester/wiki/Boat)
@@ -8,3 +8,6 @@
 * [Car](https://github.com/Jhin-Husshuck/vr-sickness-tester/wiki/Car)
 * [RollerCoaster](https://github.com/Jhin-Husshuck/vr-sickness-tester/wiki/RollerCoaster)
 * [Space](https://github.com/Jhin-Husshuck/vr-sickness-tester/wiki/Space)
+--------------------------------------------------------
+## Others
+* [DataBase](https://github.com/Jhin-Husshuck/vr-sickness-tester/wiki)
