@@ -1,5 +1,4 @@
-**[Home](https://github.com/Jhin-Husshuck/vr-sickness-tester/wiki)**
-
+[DataBase](https://github.com/Jhin-Husshuck/vr-sickness-tester/wiki)
 * [Horse](https://github.com/Jhin-Husshuck/vr-sickness-tester/wiki/Horse)
 * [HellPark -> Centrifuge](https://github.com/Jhin-Husshuck/vr-sickness-tester/wiki/Centrifuge)
 * [Boat](https://github.com/Jhin-Husshuck/vr-sickness-tester/wiki/Boat)
