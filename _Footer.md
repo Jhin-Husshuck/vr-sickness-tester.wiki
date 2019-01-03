@@ -7,7 +7,8 @@
 6. [MotorBike -> BounceBall](https://github.com/Jhin-Husshuck/vr-sickness-tester/wiki/BounceBall)
 7. [Car](https://github.com/Jhin-Husshuck/vr-sickness-tester/wiki/Car)
 8. [RollerCoaster](https://github.com/Jhin-Husshuck/vr-sickness-tester/wiki/RollerCoaster)
-9. [Space](https://github.com/Jhin-Husshuck/vr-sickness-tester/wiki/Space)
+9. [Indoor](https://github.com/Jhin-Husshuck/vr-sickness-tester/wiki/Indoor)
+10. [Space](https://github.com/Jhin-Husshuck/vr-sickness-tester/wiki/Space)
 
 ## Others
 * [DataBase](https://github.com/Jhin-Husshuck/vr-sickness-tester/wiki)
