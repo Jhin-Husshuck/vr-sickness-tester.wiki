@@ -11,13 +11,13 @@ _우주 비행사들이 훈련할 때 사용하는 대형 원심 분리기 기�
 * 플레어가 탑승한 원심 분리기 기계
 ----------------
 ## Alpha (Previously called 'HellPark')
-![Drift](/assets/Centrifuge_Alpha.png)
+![Centrifuge](https://github.com/Jhin-Husshuck/vr-sickness-tester/blob/master/assets/Centrifuge_Alpha.png)
 
 ### _Deprecated!_
 * 움직임이 너무 복잡하고 지형이 너무 커서 플레이어가 상황을 인지하기 어려움
 ---------------------------
 ## Beta (Now)
-![Drift](/assets/Centrifuge_Beta.png)
+![Centrifuge](https://github.com/Jhin-Husshuck/vr-sickness-tester/blob/master/assets/Centrifuge_Beta.png)
 ### _Difference?_
 * 전반적으로 디자인 컨셉을 변경함
 * 움직임을
